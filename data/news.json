@@ -1,5 +1,27 @@
 [
   {
+    "id": 18,
+    "title": "功能分享（3）：用Python给FPMCAE“加功能”，让复杂建模更简便",
+    "titleEn": "Feature Spotlight (3): Extending FPMCAE with Python to Simplify Complex Modeling",
+    "summary": "通过Python脚本构建可复用的参数化部件，以桁架桥、膜结构和机械齿轮为例介绍FPMCAE参数化建模二次开发。",
+    "summaryEn": "Create reusable parametric components with Python scripts, illustrated through truss bridge, membrane structure, and gear models in FPMCAE.",
+    "date": "2026-11-13",
+    "icon": "data/newsImages/python-parametric-modeling.jpg",
+    "url": "https://mp.weixin.qq.com/s/mUBA2cQvdXWtPcqoU2QDmg",
+    "featured": true
+  },
+  {
+    "id": 17,
+    "title": "学术交流：罗尧治教授出席 2026 中国计算力学大会并作大会报告",
+    "titleEn": "Academic Exchange: Professor Yaozhi Luo Delivers a Plenary Report at CCCM 2026",
+    "summary": "罗尧治教授在2026中国计算力学大会分享有限质点法计算理论及应用成果，展示FPMCAE在大型工程、新能源及机器人结构中的应用。",
+    "summaryEn": "Professor Yaozhi Luo presented advances in the Finite Particle Method at CCCM 2026, highlighting FPMCAE applications in large engineering structures, renewable energy structures, and robotics.",
+    "date": "2026-11-10",
+    "icon": "data/newsImages/cccm2026.jpg",
+    "url": "https://mp.weixin.qq.com/s/69F_Rx8d-wDjg53IHslvog",
+    "featured": true
+  },
+  {
     "id": 16,
     "title": "仿真案例（8）：FPMCAE二次开发，解锁柔性光伏的“专业化”分析流程！",
     "titleEn": "Simulation Case (8): Customizing FPMCAE for Flexible Photovoltaic Analysis",
