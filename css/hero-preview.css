@@ -12,6 +12,25 @@
 .header .dropdown-menu a:hover, .header .dropdown-menu a:focus-visible { color: #76e5df; background: rgba(73, 216, 208, .1); }
 .header .dropdown:focus-within .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
 .header .nav-link:focus-visible, .header .dropdown-menu a:focus-visible { outline: 2px solid #76e5df; outline-offset: 2px; }
+.header .nav-download {
+    justify-content: center;
+    gap: 10px;
+    min-width: 116px;
+    min-height: 44px;
+    padding: 10px 22px;
+    border: 1px solid #92f3df;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #73efdc, #36d5c5);
+    color: #062832;
+    font-size: 1rem;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(45, 212, 191, .25);
+}
+.header .nav-download:hover, .header .nav-download:focus-visible {
+    background: #93f8e5;
+    color: #062832;
+    box-shadow: 0 6px 24px rgba(45, 212, 191, .4);
+}
 
 .header .container,
 .hero-banner .container {
@@ -68,14 +87,25 @@
     line-height: 1.9;
 }
 .btn-primary-download {
-    min-height: 54px;
-    padding: 14px 27px;
-    border-radius: 4px;
-    background: #49d8d0;
-    box-shadow: 0 8px 32px rgba(45, 212, 191, .2);
+    min-width: 240px;
+    min-height: 68px;
+    gap: 12px;
+    padding: 18px 36px;
+    border: 1px solid #92f3df;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #73efdc, #36d5c5);
+    color: #062832;
+    font-size: 1.25rem;
+    font-weight: 700;
+    box-shadow: 0 10px 36px rgba(45, 212, 191, .32);
     transition: background-color .3s ease, box-shadow .3s ease, transform .3s ease;
 }
-.btn-primary-download:hover { background: #5eead4; }
+.btn-primary-download i { font-size: 1.35rem; }
+.btn-primary-download:hover {
+    background: #93f8e5;
+    box-shadow: 0 12px 40px rgba(45, 212, 191, .45);
+}
+.btn-primary-download:focus-visible { outline: 3px solid #c4fff2; outline-offset: 5px; }
 .showcase-frame {
     padding: 0;
     overflow: hidden;
@@ -274,6 +304,8 @@
     .scroll-animate { opacity: 1; transform: none; transition: none; }
     .news-card, .example-card, .showcase-frame, .filter-btn, .news-more .btn-primary { transition: none; }
     .news-card:hover, .example-card:hover { transform: none; }
+    .btn-primary-download, .header .nav-download { transition: none; }
+    .btn-primary-download:hover { transform: none; }
 }
 
 @media (max-width: 800px) {
@@ -297,4 +329,13 @@
     .hero-description { margin-bottom: 28px; }
     .showcase-frame .carousel-container { height: auto; }
     .showcase-bar { min-height: 40px; font-size: .55rem; padding: 0 12px; }
+}
+
+@media (max-width: 480px) {
+    .header .container { padding-left: 16px; padding-right: 16px; }
+    .header .logo-img { height: 34px; }
+    .header .nav-right { gap: 4px; }
+    .header .nav-download { min-width: 88px; gap: 6px; padding: 10px 12px; font-size: .875rem; }
+    .header .dropdown-toggle { padding-left: 8px; padding-right: 8px; }
+    .btn-primary-download { width: 100%; min-width: 0; }
 }

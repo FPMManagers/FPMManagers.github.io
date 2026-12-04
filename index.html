@@ -20,7 +20,10 @@
                 </a>
                 
                 <div class="nav-right">
-                    <a href="https://86863901-c170-43a6-841e-887f0f183908.oss-cn-shanghai.aliyuncs.com/FPM/FPMCAE2026-Win-x64-2.5.413.exe" class="nav-link" data-i18n="download">下载</a>
+                    <a href="https://86863901-c170-43a6-841e-887f0f183908.oss-cn-shanghai.aliyuncs.com/FPM/FPMCAE2026-Win-x64-2.5.413.exe" class="nav-link nav-download">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        <span data-i18n="download">下载</span>
+                    </a>
                     
                     <!-- <div class="dropdown">
                         <button class="nav-link dropdown-toggle" data-i18n="docs">
@@ -138,8 +141,8 @@
         </div>
     </section>
 
-    <!-- 算例库模块 -->
-    <section class="section examples-section" id="examples">
+    <!-- 算例库暂不上线；恢复时移除此处和页脚对应入口的 hidden 属性。 -->
+    <section class="section examples-section" id="examples" hidden>
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title" data-i18n="examples_title">算例库</h2>
@@ -188,7 +191,10 @@
                         <div class="qr-placeholder">
                             <img src="images/qrcodes/qr-official.svg" alt="微信公众号">
                         </div>
-                        <p data-i18n="qr_wechat">扫码关注我们</p>
+                        <p>
+                            <span data-i18n="qr_wechat">关注微信公众号</span><br>
+                            <span lang="zh-CN" translate="no">“FPMCAE结构复杂行为分析”</span>
+                        </p>
                     </div>
                     <div class="qr-item">
                         <div class="qr-placeholder">
@@ -211,7 +217,7 @@
                 </div>
                 <div class="footer-links">
                     <a href="#intro" data-i18n="nav_intro">简介</a>
-                    <a href="#examples" data-i18n="nav_examples">算例库</a>
+                    <a href="#examples" data-i18n="nav_examples" hidden>算例库</a>
                     <a href="#contact" data-i18n="nav_contact">联系我们</a>
                 </div>
                 <div class="footer-bottom">

@@ -23,6 +23,10 @@
 }
 
 /* Reset & Base Styles */
+[hidden] {
+    display: none !important;
+}
+
 *, *::before, *::after {
     margin: 0;
     padding: 0;
@@ -1029,6 +1033,10 @@ img {
 }
 
 .qr-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
     text-align: center;
 }
 

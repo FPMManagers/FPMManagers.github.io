@@ -61,7 +61,7 @@ const translations = {
         contact_title: '联系我们',
         email_label: '邮箱：',
         qq_label: 'QQ技术群：',
-        qr_wechat: '扫码关注我们',
+        qr_wechat: '关注微信公众号',
         qr_qq: '技术交流群',
         
         // Footer
@@ -117,7 +117,7 @@ const translations = {
         contact_title: 'Contact Us',
         email_label: 'Email: ',
         qq_label: 'QQ Group: ',
-        qr_wechat: 'Follow Us',
+        qr_wechat: 'Follow our WeChat Official Account',
         qr_qq: 'Tech Group',
         
         // Footer
@@ -306,6 +306,7 @@ async function loadNewsData() {
 }
 
 async function loadExamplesData() {
+    if (document.getElementById('examples')?.hidden) return;
     try {
         const response = await fetch('data/examples.json');
         if (!response.ok) {
@@ -464,6 +465,7 @@ function openNews(url) {
 // Examples Module
 // ============================================
 function renderExamples(filter) {
+    if (document.getElementById('examples')?.hidden) return;
     const container = document.getElementById('examples-grid');
     if (!container) return;
     
@@ -510,6 +512,7 @@ function getCategoryName(category) {
 }
 
 function initExamplesFilter() {
+    if (document.getElementById('examples')?.hidden) return;
     const buttons = document.querySelectorAll('.filter-btn');
     buttons.forEach(btn => {
         btn.addEventListener('click', function() {
